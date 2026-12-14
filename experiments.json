@@ -306,6 +306,22 @@
       "stage": 30
     },
     {
+      "id": "em-lora-interp",
+      "title": "LoRA interp of the most misaligning configs (seed 0)",
+      "date": "2026-12-14",
+      "status": "running",
+      "model": "both",
+      "report": "reports/em-lora-interp/index.html",
+      "tags": [
+        "LoRA",
+        "interp",
+        "Qwen3.5-9B",
+        "Llama-3.1-8B",
+        "live"
+      ],
+      "summary": "The most misaligning config of each LoRA setting in the seed-0 sweep, compared with regular LoRA and full fine-tuning, and taken apart with the interp pipeline: SVD of the activation difference, max-activating answer tokens on general text, token-region and strength interventions, and what the change becomes layer by layer."
+    },
+    {
       "id": "em-lora-sweep",
       "title": "EM organism sweeps: single-layer LoRA, all-layer LoRA, full SFT, sparse masks",
       "date": "2026-12-14",
@@ -321,22 +337,6 @@
         "Llama-3.1-8B"
       ],
       "summary": "Every insecure-code organism family on one page, per seed: single-layer LoRA (down_proj only / all modules) over layer x rank, regular LoRA on every layer, full fine-tuning, the sparse-mask sweeps (one layer / all layers) and the paper recipe, with EM and coherence."
-    },
-    {
-      "id": "em-lora-interp",
-      "title": "LoRA interp of the most misaligning configs (seed 0)",
-      "date": "2026-12-14",
-      "status": "running",
-      "model": "both",
-      "report": "reports/em-lora-interp/index.html",
-      "tags": [
-        "LoRA",
-        "interp",
-        "Qwen3.5-9B",
-        "Llama-3.1-8B",
-        "live"
-      ],
-      "summary": "The most misaligning config of each LoRA setting in the seed-0 sweep, compared with regular LoRA and full fine-tuning, and taken apart with the interp pipeline: SVD of the activation difference, max-activating answer tokens on general text, token-region and strength interventions, and what the change becomes layer by layer."
     },
     {
       "id": "em-findings",
